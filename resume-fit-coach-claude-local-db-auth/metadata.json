@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Resume Fit Coach",
+  "description": "Align your resume with standard job descriptions and manage your accomplishments journal using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
